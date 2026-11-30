@@ -9,6 +9,10 @@ Add newest first. Never edit or remove a prior entry. If a past entry needs a
 correction, add a new entry that says so. The maintenance rules are in
 [the schema](schema.md).
 
+## 2026-11-29
+
+* **Update**: `issue-triage.md`, from the retro of the triage of #93. The recipe "Set road block" said that `set.mjs` has no dry run and writes at once, and the Labels section said the same. The script now writes only with `--apply` and prints a dry run without it, so the recipe as written wrote nothing. The recipe now runs the dry run first, then `--apply`.
+
 ## 2026-11-25
 
 * **Update**: `issue-triage.md`, from the retro of the triage of #82 to #86. Required fields gains a rule: check each acceptance criterion against `main`, and exclude `plugin/CHANGELOG.md` from a grep criterion over `plugin/`. `area:repo-docs` now covers this repository's own files outside `plugin/`, CI and repository tests included. Dependencies gains a rule for a comment in another repository's tracker: write each issue in full, and check the draft with that tracker as `--repo`. The "Create issue" recipe says that a new issue has no project item. The triage found a criterion that passed before its change (#83), two grep criteria that their own changelog entry could fail (#82, #83), no area for the CI and tests of #86, no project item on any of the five issues, and a bare `#89` in the draft of a comment for GenvidTechnologies/claude-code-plugin-gvt-dev#1115.

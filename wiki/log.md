@@ -9,6 +9,10 @@ Add newest first. Never edit or remove a prior entry. If a past entry needs a
 correction, add a new entry that says so. The maintenance rules are in
 [the schema](schema.md).
 
+## 2026-12-04
+
+* **Update**: `issue-triage.md`, from the retro of the triage of #99 and #100. The recipe "Set road block" now says to save the full output of an `--apply` run, and to read the value with a bare pair before a rerun after a crash: on #100 the first `--apply` run crashed after its write, and the error was lost to `tail`. Required fields gains a rule for this public repository: a criterion that no private name appears is checked by the reviewer and does not list the names, because the leak guard checks only local paths.
+
 ## 2026-11-29
 
 * **Update**: `issue-triage.md`, from the retro of the triage of #93. The recipe "Set road block" said that `set.mjs` has no dry run and writes at once, and the Labels section said the same. The script now writes only with `--apply` and prints a dry run without it, so the recipe as written wrote nothing. The recipe now runs the dry run first, then `--apply`.

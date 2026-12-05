@@ -9,6 +9,10 @@ Add newest first. Never edit or remove a prior entry. If a past entry needs a
 correction, add a new entry that says so. The maintenance rules are in
 [the schema](schema.md).
 
+## 2026-12-05
+
+* **Update**: `issue-triage.md`, from the retro of the triage of #103. Mutation recipes gains "Set road block through the gvt-fleet CLI", the form the coach's brief named, with the outputs observed on #103: the command needs an option, a dry run is the only read, and `--apply` prints no `OK`. Required fields gains a rule: a criterion that lists only cases that give no finding passes before the check exists, so those cases share one fixture with the case that must give a finding.
+
 ## 2026-12-04
 
 * **Update**: `issue-triage.md`, from the retro of the triage of #99 and #100. The recipe "Set road block" now says to save the full output of an `--apply` run, and to read the value with a bare pair before a rerun after a crash: on #100 the first `--apply` run crashed after its write, and the error was lost to `tail`. Required fields gains a rule for this public repository: a criterion that no private name appears is checked by the reviewer and does not list the names, because the leak guard checks only local paths.
